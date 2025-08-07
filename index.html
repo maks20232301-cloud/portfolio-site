@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vavada Casino</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" rel="stylesheet" />
+</head>
+<body>
+
+
+
+    <div class="overlay">
+        <div class="popup">
+            <div class="form-container-popup">
+                <h2 class="form__title-popup">Заполните форму, чтобы получить индивидуальное предложение</h2>
+                <form id="contactForm" action="send-message.php" method="POST">
+                    <label class="label-popup" for="name">Имя:</label>
+                    <input class="input" type="text" id="name" name="name" required value="">
+                    <div id="nameError" class="error"></div>
+                
+                    <div class="input-group">
+                    <label class="label-popup" for="phone">Телефон:</label>
+                    <input class="input" type="text" id="phone" name="phone" required value="">
+                    <div id="phoneError" class="error"></div>
+                    </div>
+                
+                    <button class="button-popup" type="submit">Отправить заявку</button>
+                </form>
+                </div>
+            <button class="close-btn">Закрыть</button>
+        </div>
+    </div>
+
+
+
+    <div id="mobile-menu" class="mobile-menu">
+        <ul class="menu-list">
+            <li class="menu-item-mob">
+                <a href="#">Home</a>
+            </li>
+            <li class="menu-item-mob">
+                <a href="#gallery">Review</a>
+            </li>
+            <li class="menu-item-mob">
+                <a href="#section__tabs">Bonus</a>
+            </li>
+            <li class="menu-item-mob">
+                <a href="#section__forms">Spins</a>
+            </li>
+        </ul>
+    </div>
+
+
+    <section class="first" id="first">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="container header__inner">
+
+                <div class="burger" onclick="toggleMenu()">
+                    <div class="strip burger-strip-5">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
+                </div>
+
+                <div class="logo">
+                    <img src="img/logo.webp" alt="logo">
+                </div>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a class="nav__link" href="#">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#">Review</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#">Bonus</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#">Spins</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header__buttons">
+                    <button class="btn btn__login">Login</button>
+                    <button class="btn btn__register">Registration</button>
+                </div>
+            </div>
+        </header>
+
+        
+        <main class="main">
+            <div class="container">
+            <h1 class="section__title">Vavada Casino</h1>
+            <p class="section__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+            
+            <section class="banner">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+
+                    <!-- Слайд 1 -->
+                    <div class="swiper-slide banner-slide banner-slide-1">
+                        <div class="banner__content">
+                        <h2 class="banner__title">Free bonus</h2>
+                        <button class="btn btn--bonus">Get bonus</button>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 2 -->
+                    <div class="swiper-slide banner-slide banner-slide-2">
+                        <div class="banner__content">
+                        <h2 class="banner__title">Free bonus</h2>
+                        <button class="btn btn--bonus">Get bonus</button>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 3 -->
+                    <div class="swiper-slide banner-slide banner-slide-3">
+                        <div class="banner__content">
+                        <h2 class="banner__title">Free bonus</h2>
+                        <button class="btn btn--bonus">Get bonus</button>
+                        </div>
+                    </div>
+
+                    </div>
+
+                    
+                    <div class="swiper-button-next">
+                        
+                    </div>
+                    <div class="swiper-button-prev">
+                        
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+                </div>
+                </section>
+
+                <p class="below-banner-text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                </p>
+
+                
+            </div>
+        </main>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <div class="categories__inner">
+                    <div class="categories__item">
+                        <span class="border-line"></span>
+                        <div class="card__text">Lorem ipsum</div>
+                    </div>
+                    <div class="categories__item">
+                        <span class="border-line"></span>
+                        <div class="card__text">Lorem ipsum</div>
+                    </div>
+                    <div class="categories__item">
+                        <span class="border-line"></span>
+                        <div class="card__text">Lorem ipsum</div>
+                    </div>
+                    <div class="categories__item">
+                        <span class="border-line"></span>
+                        <div class="card__text">Lorem ipsum</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <nav class="footer__nav">
+        <ul class="footer__nav__list">
+          <li><a href="#">Contacts</a></li>
+          <li><a href="#">Rules</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__payments">
+        <ul class="footer__payments__list">
+            <li class="footer__payments__item">
+                <img src="img/visa.png" alt="Visa" />
+            </li>
+            <li>
+                <img src="img/mastercard.png" alt="Maestro" />
+            </li>
+            <li>
+                <img src="img/skrill.png" alt="Skrill" />
+            </li>
+        </ul>
+        
+        
+        
+      </div>
+
+      <p class="footer__copyright">
+        &copy; 2025 vavada.com
+      </p>
+    </div>
+  </footer>
+
+  
+  
+  
+  
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
